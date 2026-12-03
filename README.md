@@ -1,1 +1,1 @@
-https://darkzmaj.eu
+https://darkzmaj.com
